@@ -19,7 +19,7 @@ If you use these models, please cite:
 ## Requirements
 
 - Simcenter MADYMO R2021.1 or later, with a licence for the MADYMO human body models.
-- The human body models are not included, because they are licensed by Siemens. The 6 year old is the MADYMO 6 year old pedestrian model; the 12 year old is the MADYMO scalable pedestrian model scaled to a 12 year old. The names and scaling targets are in `model_details.xlsx`. Place both files in `decks/` under the names given there.
+- The human body models are not included, because they are licensed by Siemens. The 6 year old is the MADYMO 6 year old pedestrian model; the 12 year old is the MADYMO scalable pedestrian model scaled to a 12 year old by the properties explained in the journal manuscript. The names and scaling targets are in `model_details.xlsx`. Place both files in `decks/` under the names given there.
 
 ## Use
 
@@ -35,7 +35,7 @@ To reproduce any other simulation from the study, set the values listed for it i
 
 ## Origin
 
-The models were developed in the HEAD Lab, Dyson School of Design Engineering, Imperial College London, with funding from The Road Safety Trust. The 12 year old vehicle collision was reconstructed from a real collision. The Audi A6 and Nissan Qashqai models were developed by Low et al. (2025) and adapted for this study. References are listed in `model_details.xlsx`.
+The models were developed in the HEAD Lab, Dyson School of Design Engineering, Imperial College London, with funding from The Road Safety Trust. The 12 year old vehicle collision was reconstructed from a real collision taken from the Road Accident In Depth Studies (RAIDS) database. The foundations of these simulations and the Audi A6 and Nissan Qashqai models were originally developed by Low et al. (2025) and adapted for this study. References are listed in `model_details.xlsx`.
 
 ## Licence
 
