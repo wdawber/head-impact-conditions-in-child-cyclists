@@ -1,4 +1,4 @@
-# Child cyclist MADYMO models
+# Head Impact Conditions in Child Cyclists: MADYMO models
 
 MADYMO models of helmeted child cyclists, aged 6 and 12 years, in vehicle collisions and falls. These are the baseline simulations from the study below, which simulated 1,782 vehicle collisions and falls to describe the head impact conditions of child cyclists.
 
